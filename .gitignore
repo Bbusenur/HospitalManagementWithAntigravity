@@ -1,0 +1,49 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Rails
+/backend/log/*
+/backend/tmp/*
+/backend/db/*.sqlite3
+/backend/db/*.sqlite3-journal
+/backend/public/system
+/backend/coverage/
+/backend/spec/tmp
+*.rbc
+capybara-*.html
+.rspec
+/backend/config/master.key
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+/frontend/dist/
+/frontend/build/
+/frontend/.next/
+
+# Cypress
+/frontend/cypress/videos/
+/frontend/cypress/screenshots/
+# Keep the final demo if desired, but usually ignored. User wants to keep "gereksiz dosyaları atma" (don't throw away unnecessary files) but also "api keye dikkat et". 
+# I will NOT ignore the final demo video as it is the output.
+!/frontend/demo_final.mp4
+
+# ElevenLabs
+/frontend/demo_narration.mp3

@@ -1,0 +1,24 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+development:
+  <<: *default
+  database: hospital_development
+  username: postgres
+  password: buss00
+  host: 127.0.0.1
+
+test:
+  <<: *default
+  database: hospital_test
+  username: postgres
+  password: buss00
+  host: 127.0.0.1
+
+production:
+  <<: *default
+  database: hospital_production
+  username: hospital
+  password: <%= ENV["HOSPITAL_DATABASE_PASSWORD"] %>

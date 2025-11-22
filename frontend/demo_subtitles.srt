@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:04,000
+Hastane Yönetim Sistemi
+demo videosuna hoş geldiniz.
+
+2
+00:00:05,000 --> 00:00:09,000
+İlk olarak hasta girişi yapıyoruz.
+Elif Kaya kullanıcısı ile sisteme bağlanıyoruz.
+
+3
+00:00:10,000 --> 00:00:15,000
+Hasta panelinde doktor listesini görüntülüyoruz.
+Uygun bir doktor seçip randevu oluşturma adımına geçiyoruz.
+
+4
+00:00:16,000 --> 00:00:19,000
+Randevu tarihini ve saatini seçerek
+randevumuzu başarıyla oluşturuyoruz.
+
+5
+00:00:20,000 --> 00:00:24,000
+Randevularım sayfasında oluşturduğumuz
+randevuyu kontrol ediyoruz ve çıkış yapıyoruz.
+
+6
+00:00:25,000 --> 00:00:29,000
+Şimdi doktor girişi yapıyoruz.
+Doktor Ahmet Yılmaz ile sisteme giriyoruz.
+
+7
+00:00:30,000 --> 00:00:35,000
+Doktor panelinde çalışma saatlerimizi ekliyoruz.
+Tarih ve saat aralığını belirleyip kaydediyoruz.
+
+8
+00:00:36,000 --> 00:00:40,000
+Gelen randevu talebini görüntülüyor ve onaylıyoruz.
+Ardından çıkış yapıyoruz.
+
+9
+00:00:41,000 --> 00:00:45,000
+Son olarak yönetici girişi yapıyoruz.
+
+10
+00:00:46,000 --> 00:00:51,000
+Sistem özetini ve istatistikleri inceliyoruz.
+Demo tamamlandı.
